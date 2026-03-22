@@ -1,0 +1,40 @@
+.yesButton, #button {
+    cursor: pointer;
+    padding: 10px 20px;
+
+}
+body {
+    background-color: #ff2f5f;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.answer {
+    padding: 10px 22px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    
+}
+.message {
+     display: none;
+    margin-top: 20px;
+    font-size: 20px;
+    color: #120308;
+}  
+.container {
+ width: 350px;
+    padding: 30px;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.25);}
